@@ -1,0 +1,54 @@
+{
+    "$schema": "https://fundingjson.org/schema/v1.1.0.json",
+    "version": "v1.1.0",
+    "entity": {
+        "type": "individual",
+        "role": "owner",
+        "name": "Ammar",
+        "email": "ammar_ramadan151515@hotmail.com",
+        "description": "I'm a medical student who also happened to be a software developer. I contribute to open source and make open source apps in my spare time",
+        "webpageUrl": {
+            "url": "https://github.com/Ammar64"
+        }
+    },
+    "projects": [
+        {
+            "guid": "shaing-app",
+            "name": "Sharing",
+            "description": "Share files and apps on android to other devices using browser",
+            "webpageUrl": {
+                "url": "https://github.com/Ammar64/Sharing"
+            },
+            "repositoryUrl": {
+                "url": "https://github.com/Ammar64/Sharing"
+            },
+            "licenses": [
+                "spdx:AGPL-3.0-only"
+            ],
+            "tags": [
+                "android",
+                "networking",
+                "communication"
+            ]
+        }
+    ],
+    "funding": {
+        "channels": [{
+                "guid": "my-github-sponsors",
+                "type": "payment-provider",
+                "address": "https://github.com/sponsors/Ammar64"
+            }],
+        "plans": [
+            {
+                "guid": "my-college-fees",
+                "status": "active",
+                "name": "My education & tuition fees",
+                "description": "Help cover my college fees and support my education",
+                "amount": 3000,
+                "currency": "USD",
+                "frequency": "yearly",
+                "channels": ["my-github-sponsors"]
+            }
+        ]
+    }
+}
